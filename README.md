@@ -15,7 +15,6 @@
 
 - 🎓 **[agentic-tendering-research](https://github.com/evrenverse/agentic-tendering-research)** - my M.Sc. research: LLM agents vs. German public-tendering bureaucracy, measured on real tenders and live portals
 - 📊 **[claude-statusline](https://github.com/evrenverse/claude-statusline)** - the three lines of context every Claude Code session deserves, zero dependencies
-- 📬 **[proton-mail-bridge-cli](https://github.com/evrenverse/proton-mail-bridge-cli)** - Proton Mail for agents: scriptable, JSON-speaking, automation-ready
 
 ## Now
 
