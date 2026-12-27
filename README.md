@@ -1,15 +1,17 @@
+<p>
 <picture>
   <source media="(max-width: 900px) and (prefers-color-scheme: dark)" srcset="assets/chart-narrow-dark.svg">
   <source media="(max-width: 900px)" srcset="assets/chart-narrow-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/chart-wide-dark.svg">
   <img alt="Evren Tiras. Star chart of my last twelve months on GitHub: one star per day, bigger with more contributions, with my open-source projects on the day they began." src="assets/chart-wide-light.svg" width="100%">
 </picture>
+</p>
 
 Hi, I'm Evren. I build software in which AI agents do the work and people make the decisions. Most of the commits up there were written by agents I run.
 
 ## Tools for agents
 
-| | |
+| Tool | What it does |
 | --- | --- |
 | [pdf-tool](https://github.com/evrenverse/pdf-tool), [docx-tool](https://github.com/evrenverse/docx-tool), [xlsx-tool](https://github.com/evrenverse/xlsx-tool) | Agents read, fill and edit office files. An edit goes through whole or not at all. |
 | [agent-browser-plugin-proton-pass](https://github.com/evrenverse/agent-browser-plugin-proton-pass) | An agent signs in to a website and never sees the password. |
