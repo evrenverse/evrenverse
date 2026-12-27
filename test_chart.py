@@ -36,5 +36,14 @@ class YearWheel(unittest.TestCase):
             self.assertEqual(chart.collisions(layout), [])
 
 
+class Readme(unittest.TestCase):
+    def test_a_fixed_dark_theme_gets_the_wide_chart(self):
+        # For visitors with a fixed theme GitHub replaces the whole media query of every dark source,
+        # width included, so the first dark source wins on every screen.
+        readme = (chart.ROOT / "README.md").read_text()
+        dark = [line for line in readme.splitlines() if "prefers-color-scheme: dark" in line]
+        self.assertIn("chart-wide-dark.svg", dark[0])
+
+
 if __name__ == "__main__":
     unittest.main()
