@@ -1,0 +1,31 @@
+name: chart
+
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [chart.py, test_chart.py, .github/workflows/chart.yml]
+
+permissions:
+  contents: write
+
+concurrency: chart
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: pipx install uv==0.14.0
+      - run: uv run --with uharfbuzz==0.57.0 python -m unittest
+      - run: uv run chart.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: |
+          git add assets
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "chore: redraw the star chart"
+          git push
